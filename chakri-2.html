@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova Solutions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:#f4f4f4;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.about{
+    background:white;
+}
+
+.services{
+    background:#eef5ff;
+}
+
+.service-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact{
+    background:white;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin-bottom:15px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+#message{
+    margin-top:15px;
+    color:green;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>TechNova Solutions</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Welcome to TechNova Solutions</h1>
+<p>Building Modern Web Applications and Cloud Solutions</p>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+<h2>About Us</h2>
+<br>
+<p>
+TechNova Solutions is a technology company specializing in web development,
+cloud computing, DevOps, and digital transformation services. We help
+businesses build scalable and secure applications.
+</p>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+<h2>Our Services</h2>
+
+<div class="service-box">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Responsive and modern websites for businesses.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Solutions</h3>
+<p>AWS cloud deployment and infrastructure management.</p>
+</div>
+
+<div class="card">
+<h3>DevOps Services</h3>
+<p>CI/CD, Docker, Kubernetes, and automation solutions.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<h2>Contact Us</h2>
+<br>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<textarea id="messageBox"
+placeholder="Your Message"
+rows="5"
+required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="message"></p>
+
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 TechNova Solutions. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    document.getElementById("message").innerHTML =
+    "Thank you! Your message has been submitted.";
+
+    document.getElementById("contactForm").reset();
+});
+</script>
+
+</body>
+</html>
